@@ -1,0 +1,168 @@
+.wrapper{
+    display: flex;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    background-color: #fff;
+    width: 400px;
+    min-height: 400px;      
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.titulo{
+    text-align: center;
+}
+
+
+.formulario{
+    display: flex;
+    gap: 1rem;
+    width: 100%;
+}
+
+.input{
+    width: 100%;
+    height: 40px;
+    border-radius: 8px;
+    border: 1px solid #e9e9e9;
+    background-color: #f2f2f2;
+    padding: 0 10px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+
+.botonAñadir{
+    width: 45px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background-color: #06c916;
+    font-weight: bold;
+    color: #000;
+    font-size: 1.5rem;
+    transition: all 0.3s ease;
+
+    &:hover{
+        background-color: #05a70f;
+        cursor: pointer;
+        transform: scale(1.1);
+    }
+}
+
+
+.containerLista{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    text-align: left;
+    width: 100%;
+}
+
+.lista{
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    padding: .3rem;
+    margin: 0;
+    gap: 1rem;
+}
+
+.item{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 0.75rem 1rem;
+    border-radius: 10px;
+    background-color: #f7f7f7;
+    transition: background 0.2s ease, box-shadow 0.2s ease;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.item:hover {
+  background-color: #f1f1f1;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.completada {
+  text-decoration: line-through;
+  opacity: 0.6;
+  color: #777;
+}
+
+
+.btnEdit {
+  background: none;
+  border: none;
+  padding: 6px;
+  border-radius: 8px;
+  color: #555;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btnEdit:hover {
+  background-color: #eaeaea;
+  transform: scale(1.1);
+}
+
+
+.btnDelete {
+  background: none;
+  border: none;
+  padding: 6px;
+  border-radius: 8px;
+  color: #d11a2a;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btnDelete:hover {
+  background-color: rgba(209, 26, 42, 0.1);
+  transform: scale(1.1);
+}
+
+
+.texto {
+  flex: 1;
+  font-size: 0.95rem;
+  color: #333;
+  word-break: break-word;
+}
+
+.item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #aacaad;
+  cursor: pointer;
+}
+
+.inputEditar {
+  flex: 1;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #06c916;
+  font-size: 0.95rem;
+  outline: none;
+  background-color: #fff;
+  color: #000;
+  
+}
+
+.inputEditar:focus {
+  box-shadow: 0 0 0 2px rgba(6, 201, 22, 0.2);
+}
+
+
+
